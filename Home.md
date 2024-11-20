@@ -1,5 +1,11 @@
 Welcome to the JavaJudge wiki!
 
+[[Introduction]]
+[[Analysis]]
+[[Design]]
+[[Implementation]]
+[[Testing and Evaluation]]
+
 # **Introduction:** 
 
 Team Members:
@@ -14,7 +20,9 @@ This project was designed to automate the grading process of Object-Oriented Pro
 
 JavaJudge accepts a zipped file that contains multiple zipped files as student submissions. It extracts each submission, evaluates it according to the assignment specification and grades it, with feedback, in the form of a pdf.
 
-# **Analysis:**Major requirements and use cases, Target students
+# **Analysis:** Major requirements and use cases, Target students
+
+
 
 - Design: Design patterns used, Conformance to SOLID, Class Diagram
 - Implementation: How to run, Setup requirements
