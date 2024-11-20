@@ -1,0 +1,1 @@
+- Design: Design patterns used, Conformance to SOLID, Class Diagram
