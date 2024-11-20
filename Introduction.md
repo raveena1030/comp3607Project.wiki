@@ -1,5 +1,3 @@
-# **Introduction:** 
-
 Team Members:
 1. Kylan Baksh     816035777
 2. Shanice Maundy  816009822
