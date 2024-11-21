@@ -19,3 +19,6 @@ Interface Segregation - Multiple focused interfaces for each use case that allow
 Dependency Inversion - Modules depend on interfaces rather than concrete classes.
 
 ## Class Diagram:
+![projectClassDiagram](https://github.com/user-attachments/assets/d02e9577-2dbe-481e-9adc-337525c21d1c)
+
+
