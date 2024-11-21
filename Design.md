@@ -1,4 +1,4 @@
-# Design: Design patterns used, Conformance to SOLID, Class Diagram
+# Design
 
 ## Design Patterns used:
 1. Iterator Pattern was used for file handling as it allows the system to handle multiple zip file submissions by iterating through a collection of submissions.
